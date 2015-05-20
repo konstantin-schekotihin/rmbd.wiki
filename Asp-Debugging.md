@@ -1,5 +1,3 @@
-# ASP Debugging #
-
 The current project includes three modules for ASP debugging:
   * [mdebugging-hstree](MDebugging.md) and [mdebugging-asp](MDebugging.md) modules are two prototypes for debugging non-ground monotonic answer-set programs by computing minimal diagnoses. The former is based on Hitting Set-tree computation; the latter is based on ASP itself. The publication including more information about the prototypes will be submitted in January 2015.
 
