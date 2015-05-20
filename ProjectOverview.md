@@ -1,7 +1,3 @@
-<a href='Hidden comment: 
-<wiki:gadget url="http://mathml-gadget.googlecode.com/svn/trunk/mathml-gadget.xml" border="0" up_content="ax_m:=1-v_m" height="25"/>
-'></a>
-
 # Welcome to our wiki #
 
 This wiki gives you a short overview how the code is organized and what is the purpose of the different modules.
