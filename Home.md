@@ -1,4 +1,4 @@
-The project can be applied to debugging (diagnosis) of SAT (SAT4J), Constraints (Choco, JSolver) and OWL (any OWLAPI compatible reasoner) knowledge bases. At the moment the project team focuses on development on the OWL debugging module (see [Publications](http://code.google.com/p/rmbd/wiki/Publications) for details). Therefore, CP and SAT modules might be slightly outdated.
+The project can be applied to debugging (diagnosis) of SAT (SAT4J), Constraints (Choco, JSolver) and OWL (any OWLAPI compatible reasoner) knowledge bases as well as ASP programs. At the moment the project team focuses on development on the OWL debugging module (see [Publications] for details). Therefore, CP and SAT modules might be slightly outdated.
 
 Given user _requirements_ such as consistency, coherency of ontology and test cases and a _background knowledge_, which are formulas assumed to be correct, the library computes:
   * a set of _conflicts_, which are irreducible subsets of KB formulas causing violation of requirements/test cases;
